@@ -1,0 +1,101 @@
+*{
+    padding-top: 0px;
+    margin: 0px;
+    border: 0px;
+
+}
+body{
+    background-image: url(images.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    
+    padding-bottom: 50px;
+    color: white;
+    position: relative;
+    top:30px;
+    
+
+}
+h2{
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+}
+.color{
+    color: ivory;
+}
+
+.style1{
+    text-decoration: none;
+    color:ivory;
+    padding: 5px;
+    
+    margin-left: 20px;
+    margin-right: 20px;
+    position: relative;
+    top:10px;
+    
+}
+.style1:hover{
+   border-bottom: 2px solid white;
+   border-top: 2px solid white;
+}
+}
+table{
+    width: 300px;
+    margin: auto;
+    border-spacing: 0px; spa
+}
+th{
+    text-align:center;
+    text-transform: uppercase;
+    border-bottom: 2px black solid;
+    padding: 10px;
+    border: 2px white solid;
+    color:white;
+}
+td{
+    padding: 10px;
+    text-align: center;
+    border: 2px white solid;
+    color:white
+}
+.about{
+    color: ivory;
+    text-align: center;
+    
+}
+.index{
+    color: ivory;
+    text-decoration: double;
+}
+.index1{
+    color: rgb(255, 255, 255);
+
+}
+.last{
+    color:rgb(255, 255, 255);
+    text-align: center;
+}
+.Dinner{
+    position: relative;
+    left: 150px;
+}
+.Breakfast{
+    position: relative;
+    left: 150px;
+}
+.Lunch{
+position: relative;
+left: 130px;
+}
+.lunch{
+    color:ivory;
+    position: relative;
+    right: 200px;
+}
